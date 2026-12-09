@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/ThinkBook/OneDrive - Ministere de l'education nationale, du préscolaire et des sports/Bureau/2A IR/C++/TP_EXAMENN",
+      "program": "c:/Users/ThinkBook/OneDrive - Ministere de l'education nationale, du préscolaire et des sports/Bureau/2A IR/C++/TP_EXAMENN/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
